@@ -20,11 +20,12 @@ android {
   // The 37.1 minor platform: Compose 1.13 needs it and the SDK has it installed.
   compileSdkMinor = 1
   defaultConfig {
-    applicationId = "io.github.yukarikaname.openchromecast"
+    // This fork is its own app: it is signed with another key, so it cannot update the original.
+    applicationId = "io.github.trueseat.openchromecast"
     minSdk = 26
     targetSdk = 37
-    versionCode = 4
-    versionName = "1.2.1"
+    versionCode = 5
+    versionName = "1.2.2"
     // The receiver is only built for the two ABIs the NDK script cross-compiles. Without this the bundle
     // still carries armeabi-v7a and x86, because a dependency ships them, and Play would hand a 32-bit device
     // an APK whose libopenchromecast.so is not in it.

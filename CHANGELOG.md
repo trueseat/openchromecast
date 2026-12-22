@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.7 — 2026-12-22
+
+Android is versionCode 10 / versionName 1.2.7.
+
+### Fixed
+
+- A camera that stopped sending no longer has its last seconds replayed forever on Android. The receiver
+  says it is waiting, shows the picture again when there is something new, and ends the cast after a while.
+- A live cast on Android reports how long it has been playing. Its time used to stand still.
+- A live cast has no length, instead of a length of zero.
+
 ## 1.2.6 — 2026-12-22
 
 Android is versionCode 9 / versionName 1.2.6.

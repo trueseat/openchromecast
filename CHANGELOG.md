@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.5 — 2026-12-22
+
+Android is versionCode 8 / versionName 1.2.5.
+
+### Fixed
+
+- An HLS cast on Android reconnects at the live edge after a dropped connection or a segment the server no
+  longer has, instead of ending. If it cannot, the window says what the server answered.
+
 ## 1.2.4 — 2026-12-22
 
 The trueseat fork, with its own Android application id. Android is versionCode 7 / versionName 1.2.4.

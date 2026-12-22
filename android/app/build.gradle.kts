@@ -24,8 +24,8 @@ android {
     applicationId = "io.github.trueseat.openchromecast"
     minSdk = 26
     targetSdk = 37
-    versionCode = 5
-    versionName = "1.2.2"
+    versionCode = 6
+    versionName = "1.2.3"
     // The receiver is only built for the two ABIs the NDK script cross-compiles. Without this the bundle
     // still carries armeabi-v7a and x86, because a dependency ships them, and Play would hand a 32-bit device
     // an APK whose libopenchromecast.so is not in it.

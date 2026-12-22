@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.6 — 2026-12-22
+
+Android is versionCode 9 / versionName 1.2.6.
+
+### Fixed
+
+- With **Open when casting** allowed, a cast with a picture always turns the Android screen on. It stayed
+  off when the window had been opened by hand before the screen went off.
+- The screen stays on for the whole cast, also while a stream is loaded again.
+
 ## 1.2.5 — 2026-12-22
 
 Android is versionCode 8 / versionName 1.2.5.
